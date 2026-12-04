@@ -2,9 +2,9 @@
 cask "ftm@nightly" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.1.27-nightly.20261204.76"
-  sha256 arm:   "b93eb280e4c93db4e8d67a877f27318b4106257b9c4d80e5e2693b415f98062d",
-         intel: "3834bdc8cbc02b162d05f125c4a32d31dc201164f1527e9300f97e212b6a40a4"
+  version "0.1.27-nightly.20261204.81"
+  sha256 arm:   "4611b72799d0e26bcb2f046aefe3cafa49f63b7a41ff55119c68f22c1e0afb48",
+         intel: "d20a89b4af52d2c853c1c3c20b407ed4ff6661f6d1ff2f2a5560a1ca1eb1ac9e"
 
   url "https://github.com/Frazzer951/ftm/releases/download/v#{version}/FTM.Nightly_#{version}_#{arch}.dmg"
   name "FTM Nightly"
