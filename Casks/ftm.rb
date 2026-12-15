@@ -2,9 +2,9 @@
 cask "ftm" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.1.29"
-  sha256 arm:   "6e500f64e313cfd9d134c48fa015bb8aa758f734336f10bc1a3530afd337dfdc",
-         intel: "01abf8a5f5eafd5e740ca7ef981655a6f8f077116cef278a4244c793d0d6dbad"
+  version "0.1.30"
+  sha256 arm:   "378b9f68cd4558a775612badfcd099dad441c66245e164a7660402ec2d5b9836",
+         intel: "06b815ba1f8e628da5701a119469044877495a929892c5f31435912b61e0725a"
 
   url "https://github.com/Frazzer951/ftm/releases/download/v#{version}/FTM_#{version}_#{arch}.dmg"
   name "FTM"
